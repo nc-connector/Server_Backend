@@ -111,6 +111,7 @@ OC.L10N.register(
   "Hide editor": "Skrýt editor",
   "HTML template used for the share block inserted by mail clients.": "HTML šablona používaná pro blok sdílení vložený poštovními klienty.",
   "Hungarian": "maďarský",
+  "Turkish": "Turečtina",
   "In attachment mode recipients always have read-only access.": "V režimu přílohy mají příjemci vždy přístup pouze pro čtení.",
   "Inactive": "Neaktivní",
   "Individual seat users can differ from defaults.": "Jednotliví uživatelé se Seatem se mohou lišit od výchozích hodnot.",

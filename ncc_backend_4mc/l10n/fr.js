@@ -111,6 +111,7 @@ OC.L10N.register(
   "Hide editor": "Masquer l'éditeur",
   "HTML template used for the share block inserted by mail clients.": "Modèle HTML utilisé pour le bloc de partage inséré par les clients e-mail.",
   "Hungarian": "hongrois",
+  "Turkish": "Turc",
   "In attachment mode recipients always have read-only access.": "En mode pièce jointe, les destinataires ont toujours un accès en lecture seule.",
   "Inactive": "Inactif",
   "Individual seat users can differ from defaults.": "Les utilisateurs disposant d’un Seat peuvent différer des valeurs par défaut.",

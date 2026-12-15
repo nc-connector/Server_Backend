@@ -217,10 +217,10 @@ HTML;
 		'share_password_template' => ['type' => 'string', 'default' => self::DEFAULT_SHARE_PASSWORD_TEMPLATE, 'max_length' => 32768],
 
 		'language_share_html_block' => ['type' => 'enum', 'default' => 'en', 'options' => [
-			'ui_default', 'custom', 'en', 'de', 'fr', 'zh_cn', 'zh_tw', 'it', 'ja', 'nl', 'pl', 'pt_br', 'pt_pt', 'ru', 'es', 'cs', 'hu',
+			'ui_default', 'custom', 'en', 'de', 'fr', 'zh_cn', 'zh_tw', 'it', 'ja', 'nl', 'pl', 'pt_br', 'pt_pt', 'ru', 'es', 'cs', 'hu', 'tr',
 		]],
 		'language_talk_description' => ['type' => 'enum', 'default' => 'en', 'options' => [
-			'ui_default', 'custom', 'en', 'de', 'fr', 'zh_cn', 'zh_tw', 'it', 'ja', 'nl', 'pl', 'pt_br', 'pt_pt', 'ru', 'es', 'cs', 'hu',
+			'ui_default', 'custom', 'en', 'de', 'fr', 'zh_cn', 'zh_tw', 'it', 'ja', 'nl', 'pl', 'pt_br', 'pt_pt', 'ru', 'es', 'cs', 'hu', 'tr',
 		]],
 		'talk_invitation_template_format' => ['type' => 'enum', 'default' => TalkTemplateRuntimeService::FORMAT_PLAIN_TEXT, 'options' => [
 			TalkTemplateRuntimeService::FORMAT_PLAIN_TEXT, TalkTemplateRuntimeService::FORMAT_HTML,

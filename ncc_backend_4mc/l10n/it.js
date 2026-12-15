@@ -111,6 +111,7 @@ OC.L10N.register(
   "Hide editor": "Nascondi editor",
   "HTML template used for the share block inserted by mail clients.": "Modello HTML usato per il blocco di condivisione inserito dai client di posta.",
   "Hungarian": "ungherese",
+  "Turkish": "Turco",
   "In attachment mode recipients always have read-only access.": "In modalità allegato i destinatari hanno sempre accesso in sola lettura.",
   "Inactive": "Inattivo",
   "Individual seat users can differ from defaults.": "I singoli utenti con Seat possono differire dai valori predefiniti.",

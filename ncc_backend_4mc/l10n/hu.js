@@ -111,6 +111,7 @@ OC.L10N.register(
   "Hide editor": "Szerkesztő elrejtése",
   "HTML template used for the share block inserted by mail clients.": "A levelező kliensek által beszúrt megosztási HTML-blokkhoz használt sablon.",
   "Hungarian": "magyar",
+  "Turkish": "Török",
   "In attachment mode recipients always have read-only access.": "Csatolási módban a címzettek mindig csak olvasási hozzáféréssel rendelkeznek.",
   "Inactive": "Inaktív",
   "Individual seat users can differ from defaults.": "Az egyes Seattel rendelkező felhasználók eltérhetnek az alapértékektől.",

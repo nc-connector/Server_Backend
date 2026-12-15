@@ -111,6 +111,7 @@ OC.L10N.register(
   "Hide editor": "Editor ausblenden",
   "HTML template used for the share block inserted by mail clients.": "HTML-Vorlage für den Freigabe-Block, der von Mail-Clients eingefügt wird.",
   "Hungarian": "Ungarisch",
+  "Turkish": "Türkisch",
   "In attachment mode recipients always have read-only access.": "Im Anhangmodus haben Empfänger immer nur Lesezugriff.",
   "Inactive": "Inaktiv",
   "Individual seat users can differ from defaults.": "Einzelne Seat-Benutzer können von den Standardwerten abweichen.",
