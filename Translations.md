@@ -19,6 +19,7 @@ This app is localized via Nextcloud app l10n files (`ncc_backend_4mc/l10n/*.json
 | `pt_BR` | Português (Brasil) |
 | `pt_PT` | Português (Portugal) |
 | `ru` | Русский |
+| `tr` | Türkçe |
 | `zh_CN` | 简体中文 |
 | `zh_TW` | 繁體中文 |
 
