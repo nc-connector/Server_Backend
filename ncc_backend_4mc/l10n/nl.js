@@ -111,6 +111,7 @@ OC.L10N.register(
   "Hide editor": "Editor verbergen",
   "HTML template used for the share block inserted by mail clients.": "HTML-sjabloon voor het deelblok dat door mailclients wordt ingevoegd.",
   "Hungarian": "Hongaars",
+  "Turkish": "Turks",
   "In attachment mode recipients always have read-only access.": "In de bijlagemodus hebben ontvangers altijd alleen-lezen toegang.",
   "Inactive": "Inactief",
   "Individual seat users can differ from defaults.": "Individuele gebruikers met Seat kunnen afwijken van de standaardwaarden.",

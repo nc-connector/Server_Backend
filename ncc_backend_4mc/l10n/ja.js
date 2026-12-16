@@ -111,6 +111,7 @@ OC.L10N.register(
   "Hide editor": "エディターを隠す",
   "HTML template used for the share block inserted by mail clients.": "メールクライアントが挿入する共有HTMLブロックに使用するテンプレートです。",
   "Hungarian": "ハンガリー語",
+  "Turkish": "トルコ語",
   "In attachment mode recipients always have read-only access.": "添付ファイル モードでは、受信者は常に読み取り専用アクセス権を持ちます。",
   "Inactive": "非アクティブ",
   "Individual seat users can differ from defaults.": "個々のSeat ユーザーはデフォルトと異なる場合があります。",

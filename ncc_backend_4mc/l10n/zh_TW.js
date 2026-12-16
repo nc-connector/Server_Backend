@@ -111,6 +111,7 @@ OC.L10N.register(
   "Hide editor": "隱藏編輯器",
   "HTML template used for the share block inserted by mail clients.": "用於郵件用戶端插入的分享 HTML 區塊範本。",
   "Hungarian": "匈牙利",
+  "Turkish": "土耳其語",
   "In attachment mode recipients always have read-only access.": "在附件模式下，收件者始終具有唯讀存取權限。",
   "Inactive": "不活躍",
   "Individual seat users can differ from defaults.": "個別擁有 Seat 的使用者可以不同於預設值。",
